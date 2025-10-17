@@ -312,6 +312,7 @@ export default function AdminDashboard({ user, logout }) {
         <DialogContent data-testid="create-voucher-dialog">
           <DialogHeader>
             <DialogTitle className="text-2xl font-bold">Create Vouchers</DialogTitle>
+            <DialogDescription>Generate vouchers for customers to purchase internet access</DialogDescription>
           </DialogHeader>
           <div className="space-y-4 py-4">
             <div>
