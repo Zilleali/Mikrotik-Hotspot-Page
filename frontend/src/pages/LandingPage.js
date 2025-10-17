@@ -220,6 +220,7 @@ export default function LandingPage({ user, setUser, checkAuth }) {
         <DialogContent className="sm:max-w-md" data-testid="auth-dialog">
           <DialogHeader>
             <DialogTitle className="text-2xl font-bold text-center">Welcome</DialogTitle>
+            <DialogDescription className="text-center">Login or register to access your hotspot account</DialogDescription>
           </DialogHeader>
           <Tabs defaultValue="login" className="w-full">
             <TabsList className="grid w-full grid-cols-2">
