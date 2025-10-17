@@ -185,9 +185,9 @@ export default function Dashboard({ user, logout }) {
         <DialogContent data-testid="activate-voucher-dialog">
           <DialogHeader>
             <DialogTitle className="text-2xl font-bold">Activate Voucher</DialogTitle>
+            <DialogDescription>Enter your voucher code to activate your internet access.</DialogDescription>
           </DialogHeader>
           <div className="space-y-4 py-4">
-            <p className="text-gray-600">Enter your voucher code to activate your internet access.</p>
             <Input
               placeholder="Enter voucher code"
               value={voucherCode}
