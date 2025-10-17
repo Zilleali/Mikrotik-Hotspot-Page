@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import { API } from "../App";
@@ -19,7 +19,7 @@ export default function LandingPage({ user, setUser, checkAuth }) {
   const [loginData, setLoginData] = useState({ email: "", password: "" });
   const [registerData, setRegisterData] = useState({ email: "", password: "", full_name: "" });
 
-  useState(() => {
+  useEffect(() => {
     fetchPlans();
   }, []);
 
